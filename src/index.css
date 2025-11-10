@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-bitso-blue text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-600 transition-colors;
+  }
+  
+  .btn-secondary {
+    @apply border border-gray-300 text-gray-700 px-6 py-3 rounded-lg font-medium hover:bg-gray-50 transition-colors;
+  }
+  
+  .crypto-card {
+    @apply bg-white rounded-xl p-4 shadow-sm border border-gray-100 min-w-[120px] text-center;
+  }
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #E8EBFF 0%, #A8B5FF 100%);
+}
+
+.ticker-scroll {
+  animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
